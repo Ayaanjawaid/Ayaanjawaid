@@ -1,4 +1,4 @@
-[ReadMe.md](https://github.com/user-attachments/files/23152807/ReadMe.md)## Hi there 👋[Uploading Read# 💫 About Me:
+💫 About Me:
 👋 Hi! I'm Ayaan Jawaid, a passionate Data Science & Machine Learning Enthusiast who loves turning data into actionable insights.<br>💡 I enjoy working on AI-driven projects, data analytics, and web development that solve real-world problems.<br>🔭 Currently exploring Product Analytics, CRM insights, and Flask-based ML Web Apps.<br>🧠 Currently exploring MLops, including Docker, Flask, AWS ECS, CI/CD pipelines (GitHub Actions), and MLflow for experiment tracking.<br>💻 Skilled in Python, Pandas, NumPy, SQL, Tableau, Power BI, HTML, CSS, JavaScript, React.js, and Flask.<br>🚀 I’ve completed multiple projects like Brain Stroke Prediction, Play Store Data Analysis, and the CARS-24 Prediction App, etc.<br>🎯 Goal: To combine data science and software development to build intelligent digital products.<br>⚡ Fun fact: I love making things simple and keeping everything organized—whether it’s code, dashboards, or life itself 😄
 
 
@@ -15,24 +15,7 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-  ## 💰 You can help me by Donating
+  ## 💰 You can help me by donating
   [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/https://buymeacoffee.com/ayaanjawaid) 
 
   
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->Me.md…]()
-
-
-<!--
-**Ayaanjawaid/Ayaanjawaid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
