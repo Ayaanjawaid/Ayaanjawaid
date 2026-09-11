@@ -1,21 +1,291 @@
-💫 About Me:
-AI Engineer and AI Evaluation Specialist with 1+ year of hands-on experience across AI training, multimodal data evaluation, backend development, cloud infrastructure, and LLM-powered applications. Experienced in building AI products, evaluating model outputs, supporting AI training workflows, and delivering freelance technology solutions. Skilled in Python, Prompt Engineering, RAG pipelines, AWS, React, Flask, and modern AI development workflows.
+<!--
+███████╗ ██████╗ ██╗   ██╗
+██╔════╝██╔═══██╗╚██╗ ██╔╝
+█████╗  ██║   ██║ ╚████╔╝
+██╔══╝  ██║   ██║  ╚██╔╝
+██║     ╚██████╔╝   ██║
+╚═╝      ╚═════╝    ╚═╝
 
+AI ENGINEER • LLM • RAG • AGENTS • PYTHON
+-->
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ayaan_jawaid_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ayanjawaid/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ayanjawaid.mca2023@gmail.com) 
+<div align="center">
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Square Enix](https://img.shields.io/badge/SquareEnix-%23ED1C24.svg?style=for-the-badge&logo=SquareEnix&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Ayaanjawaid&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Ayaanjawaid&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ayaanjawaid&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=25&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Ayan+Jawaid+%F0%9F%91%8B;AI+Engineer+%7C+LLM+%7C+RAG+%7C+AI+Agents;Building+AI+systems+that+solve+real+problems.;Python+%7C+Backend+%7C+Cloud+%7C+AI+Engineering;Turning+ideas+into+working+products+%F0%9F%9A%80" alt="Typing SVG" />
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<br>
 
-  ## 💰 You can help me by donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/https://buymeacoffee.com/ayaanjawaid) 
+<a href="https://github.com/Ayaanjawaid">
+<img src="https://komarev.com/ghpvc/?username=Ayaanjawaid&label=PROFILE%20VIEWS&color=0e75b6&style=flat-square" alt="Profile views"/>
+</a>
+
+<a href="https://github.com/Ayaanjawaid?tab=followers">
+<img src="https://img.shields.io/github/followers/Ayaanjawaid?label=FOLLOWERS&style=flat-square&logo=github" alt="GitHub followers"/>
+</a>
+
+<a href="https://github.com/Ayaanjawaid?tab=repositories">
+<img src="https://img.shields.io/github/stars/Ayaanjawaid?label=TOTAL%20STARS&style=flat-square&logo=github" alt="GitHub stars"/>
+</a>
+
+</div>
+
+---
+
+## 🧠 `whoami`
+
+```python
+class AyanJawaid:
+
+    role = "AI Engineer"
+
+    focus = [
+        "LLM Applications",
+        "RAG Pipelines",
+        "AI Agents",
+        "Prompt Engineering",
+        "AI Evaluation",
+        "Python Backend Engineering",
+        "Multimodal AI"
+    ]
+
+    currently_building = [
+        "AI-powered applications",
+        "Agentic workflows",
+        "LLM + RAG systems",
+        "API-driven backends",
+        "Automation & integrations"
+    ]
+
+    philosophy = "Build → Break → Debug → Improve → Ship"
+```
+
+> **I build, evaluate, debug, and deploy AI-powered systems — from LLM applications and RAG pipelines to production-oriented backends and intelligent workflows.**
+
+My work sits at the intersection of **AI engineering, backend development, and product building**.
+
+I enjoy taking a problem from **idea → architecture → implementation → debugging → deployment**.
+
+---
+
+# 🏆 ACHIEVEMENTS
+
+<div align="center">
+
+### 🥇 GOLD — KANZ AI GLOBAL HACKATHON
+
+**NexoRaid — Privacy-First AI Workspace**
+
+AI Showcase Featured Project · July 2026
+
+<br>
+
+### 🌎 GUINNESS WORLD RECORD
+
+**Participant — Most users in an AI video lesson**
+
+**14,075 participants**
+
+Kanz × Saudi Arabia's Ministry of Human Resources and Social Development
+July 2026
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/%F0%9F%A5%87%20Kanz%20AI%20Global%20Hackathon-GOLD-FFD700?style=for-the-badge" />
+<img src="https://img.shields.io/badge/%F0%9F%8C%8E%20Guinness%20World%20Record-14%2C075%20Participants-1f1f1f?style=for-the-badge" />
+
+</div>
+
+---
+
+# 🚀 WHAT I'M BUILDING
+
+<table>
+<tr>
+<td width="50%">
+
+### 🤖 AI Engineering
+
+* LLM-powered applications
+* RAG architectures
+* AI agents
+* Agentic workflows
+* Prompt engineering
+* LLM orchestration
+* Multimodal AI
+* AI evaluation & calibration
+
+</td>
+
+<td width="50%">
+
+### ⚙️ Engineering
+
+* Python backends
+* REST APIs
+* Third-party integrations
+* Cloud infrastructure
+* Dockerized applications
+* Video processing pipelines
+* Automation
+* Production debugging
+
+</td>
+</tr>
+</table>
+
+---
+
+# 🔥 FEATURED PROJECTS
+
+## 🧠 NexoRaid — Privacy-First AI Workspace
+
+**🥇 Gold — Kanz AI Global Hackathon**
+
+`Next.js` `TypeScript` `WebGPU` `WebLLM` `RAG` `AI Agents`
+
+> An AI workspace designed around **privacy-first, browser-native AI**.
+
+### What makes it interesting?
+
+* 🖥️ Runs open-source LLMs directly in the browser
+* ⚡ WebGPU-powered local inference
+* 🔐 Zero cloud dependency for local inference
+* 🔑 No API key required for local models
+* 🔄 Smart Provider Router
+* 🧠 Local + cloud LLM orchestration
+* 📄 Browser-native OCR
+* 📚 PDF text extraction
+* 📊 Automatic diagram rendering
+* 🌐 Agentic web search
+* 🔎 Real-time RAG
+
+### Supported model ecosystem
+
+`Llama 3.2` · `Qwen 2.5` · `Phi 3.5`
+
+### Cloud providers
+
+`OpenAI` · `Groq` · `OpenRouter` · `Gemini`
+
+---
+
+## 🎙️ VoxLens — AI Pronunciation Checker
+
+`Next.js` `OpenAI` `Groq` `Gemini` `OpenRouter` `Web Speech API`
+
+An AI-powered pronunciation analysis application using a **multi-provider speech-to-text architecture**.
+
+### Highlights
+
+* 🎤 Speech-to-text processing
+* 🔀 Automatic provider routing
+* 🛡️ Graceful fallback architecture
+* 🔐 Privacy-first processing
+* 🧹 No audio storage
+* 🧹 No transcript storage
+* 🧹 No score persistence
+
+---
+
+## 🎬 STREAMFORGE — Enterprise OTT Video Platform
+
+`Python` `FFmpeg` `AWS S3` `CloudFront` `Docker` `HLS`
+
+A production-oriented video processing platform built for automated OTT workflows.
+
+```text
+Video Upload
+     │
+     ▼
+┌──────────────┐
+│   Ingestion  │
+└──────┬───────┘
+       ▼
+┌──────────────┐
+│    FFmpeg    │
+│  Transcoding │
+└──────┬───────┘
+       ▼
+┌──────────────┐
+│ Adaptive HLS │
+│  360p → 4K   │
+└──────┬───────┘
+       ▼
+┌──────────────┐
+│   AWS S3     │
+└──────┬───────┘
+       ▼
+┌──────────────┐
+│  CloudFront  │
+└──────────────┘
+```
+
+Containerized with **Docker** and designed around scalable video delivery.
+
+---
+
+## 🛒 E-Commerce CMS
+
+`Django REST Framework` `React` `REST APIs` `JSON` `SQL`
+
+A full-stack e-commerce management platform featuring:
+
+* Product management
+* Inventory management
+* Order processing
+* Role-based access control
+* REST APIs
+* JSON-driven workflows
+* Multi-payment gateway integration
+
+---
+
+## 🌐 NinthLoop Studio
+
+**AI-Powered Digital Solutions Platform**
+
+A client-facing technology platform for delivering:
+
+* 🤖 AI chatbot integrations
+* 🌐 Business websites
+* 📅 Booking systems
+* 🎯 Landing pages
+* 📊 GA4 acquisition tracking
+* 📱 Telegram-based lead management
+* 📱 Mobile-first experiences
+* 🔎 SEO-optimized websites
+
+---
+
+# 🧩 MY AI ENGINEERING STACK
+
+<div align="center">
+
+### 🧠 AI / LLM
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20Agents-FF6B35?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM%20Orchestration-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt%20Engineering-00A67E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Multimodal%20AI-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20Evaluation-6366F1?style=for-the-badge"/>
+
+### ⚙️ Backend
+
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
+
+### 🌐 Frontend
+
+<img src="https://img.shields.io/badge/Next.js-000000?
 
   
